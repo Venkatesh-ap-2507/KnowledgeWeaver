@@ -1,0 +1,13 @@
+streamlit
+langchain
+langchain-openai
+langchain-community
+langchain-core
+neo4j
+python-dotenv
+openai
+Pillow
+PyMuPDF
+unstructured
+uuid
+pyvis
